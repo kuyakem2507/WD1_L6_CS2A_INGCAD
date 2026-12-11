@@ -137,7 +137,7 @@ const CONFIG = {
     items: [
       { label: "Email",    text: "kemrickabecia25@gmail.com",            url: "mailto:kemrickabecia25@gmail.com" },
       { label: "GitHub",   text: "github.com/Kuyakem2507",   url: "https://github.com/Kuyakem2507" },
-      { label: "LinkedIn", text: "linkedin.com/in/your-name",  url: "https://linkedin.com/in/your-name" },
+      { label: "LinkedIn", text: "https://kuyakem2507.github.io/WD1_L6_CS2A_INGCAD/",  url: "https://kuyakem2507.github.io/WD1_L6_CS2A_INGCAD/" },
       { label: "Location", text: "Dinaratan, Salcedo, Ilocos Sur, Philippines",     url: "" }
     ]
   }
